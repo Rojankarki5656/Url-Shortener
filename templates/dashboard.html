@@ -1,0 +1,11 @@
+<a href="/create/">Create New</a> | <a href="/logout/">Logout</a>
+<ul>
+{% for url in urls %}
+  <li>
+    {{ request.get_host }}/{{ url.short_key }}
+    | Clicks: {{ url.click_count }}
+    | <a href="/qr/{{ url.short_key }}/">QR</a>
+    | <a href="/delete/{{ url.id }}/">Delete</a>
+  </li>
+{% endfor %}
+</ul>

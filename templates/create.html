@@ -1,0 +1,7 @@
+<form method="post">
+  {% csrf_token %}
+  <input name="original_url" placeholder="Long URL" required>
+  <input name="custom_key" placeholder="Custom short URL (optional)">
+  <input type="datetime-local" name="expires_at">
+  <button>Create</button>
+</form>
